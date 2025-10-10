@@ -1,0 +1,17 @@
+{
+  "name": "n8n-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "mysql2": "^3.15.2",
+    "n8n": "^1.114.4"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node -r dotenv/config node_modules/n8n/bin/n8n start"
+  },
+  "author": "garycdev",
+  "license": "ISC"
+}
